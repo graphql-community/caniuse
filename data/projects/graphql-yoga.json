@@ -65,8 +65,8 @@
       "note": ""
     },
     "on-error": {
-      "since": "-",
-      "note": "In progress ([pr](https://github.com/graphql-hive/graphql-yoga/pull/4648))"
+      "since": "6.2.0 (partial)",
+      "note": "`PROPAGATE` and `HALT` are supported. `NULL` is rejected with a 400 (`ON_ERROR_UNSUPPORTED`) because it needs support in the execution engine ([GraphQL.js](../project/graphql-js)). `HALT` can't be used with `@defer`/`@stream`. [pr](https://github.com/graphql-hive/graphql-yoga/pull/4648), [release](https://github.com/graphql-hive/graphql-yoga/releases/tag/graphql-yoga%406.2.0)"
     },
     "one-of": {
       "since": "2.0.0",
